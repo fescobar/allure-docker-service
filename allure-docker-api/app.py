@@ -76,7 +76,7 @@ app.config['JWT_REFRESH_TOKEN_EXPIRES'] = False
 CORS_ALLOWED_ORIGINS = set()
 
 DEV_MODE = 0
-HOST = '0.0.0.0'
+HOST = '*'
 PORT = os.environ['PORT']
 THREADS = 7
 URL_SCHEME = 'http'
